@@ -72,7 +72,7 @@ jobs:
       # このプロジェクトは依存を csproj の DependsOn ではなく manifest.json に持つため、
       # アクションが読む game-version と additional-dependencies を明示する。
       # アクションは範囲内で最も低いバージョンを選ぶので、対象の GameVersion に
-      # 対応した最小を指定する (BSIPA 4.3.5 は 1.40.8 非対応、4.3.6 が対応済み)。
+      # 対応した最小を指定する (1.47.0 向け: BSIPA 4.3.8 / SiraUtil 3.5.1 / BSML 1.14.3 / BS Utils 1.14.4 / SongCore 3.17.0)。
       - name: Set up Beat Saber
         uses: nicoco007/setup-beat-saber@v1
         with:
