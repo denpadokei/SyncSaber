@@ -1,4 +1,4 @@
-﻿using BeatSaberMarkupLanguage.Settings;
+using BeatSaberMarkupLanguage.Settings;
 using BS_Utils.Utilities;
 using IPA;
 using IPA.Config.Stores;
@@ -61,7 +61,7 @@ namespace SyncSaber
             _ = this.DelayedStartup();
         }
 
-        private void BSEvents_earlyMenuSceneLoadedFresh(ScenesTransitionSetupDataSO obj)
+        private void BSEvents_earlyMenuSceneLoadedFresh(ScenesTransitionSetupData obj)
         {
             
         }
