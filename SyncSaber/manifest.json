@@ -6,14 +6,14 @@
     "version": "11.0.0",
     "description": "",
     "gameVersion": "1.47.0",
-  "dependsOn": {
-      "BSIPA": "^4.3.8",
-      "SiraUtil": "^3.5.1",
-      "BeatSaberMarkupLanguage": "^1.14.3",
-    "BS Utils": "^1.14.4",
-      "SongCore": "^3.17.0"
-  },
+    "dependsOn": {
+        "BSIPA": "^4.3.8",
+        "SiraUtil": "^3.5.1",
+        "BeatSaberMarkupLanguage": "^1.14.3",
+        "BS Utils": "^1.14.4",
+        "SongCore": "^3.17.0"
+    },
     "links": {
-      "project-source": "https://github.com/denpadokei/SyncSaber"
+        "project-source": "https://github.com/denpadokei/SyncSaber"
     }
-  }
+}
