@@ -61,7 +61,7 @@ namespace SyncSaber
             _ = this.DelayedStartup();
         }
 
-        private void BSEvents_earlyMenuSceneLoadedFresh(ScenesTransitionSetupDataSO obj)
+        private void BSEvents_earlyMenuSceneLoadedFresh(ScenesTransitionSetupData obj)
         {
             
         }

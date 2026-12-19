@@ -2,7 +2,7 @@
 
 [![Build and Release](https://github.com/denpadokei/SyncSaber/actions/workflows/build-and-release.yml/badge.svg)](https://github.com/denpadokei/SyncSaber/actions/workflows/build-and-release.yml)
 
-お気に入りマッパーの新曲や BeastSaber のフィード、ScoreSaber のランク譜面を自動で集めてくる MOD です。上流は rambo412/SyncSaber (オリジナルの作者は brian91292) で、現在はこのフォークで Beat Saber 1.40.8 向けにメンテナンスしています。
+お気に入りマッパーの新曲や BeastSaber のフィード、ScoreSaber のランク譜面を自動で集めてくる MOD です。上流は rambo412/SyncSaber (オリジナルの作者は brian91292) で、現在はこのフォークで Beat Saber 1.47.0 向けにメンテナンスしています。
 
 ## 機能
 
@@ -19,14 +19,14 @@
 
 | 項目 | 内容 |
 | --- | --- |
-| Beat Saber | 1.40.8 |
-| 依存 MOD | BSIPA 4.3.6 / SiraUtil 3.2.0 / BeatSaberMarkupLanguage 1.12.5 / BS Utils 1.14.2 / SongCore 3.15.3 |
+| Beat Saber | 1.47.0 |
+| 依存 MOD | BSIPA 4.3.8 / SiraUtil 3.5.1 / BeatSaberMarkupLanguage 1.14.3 / BS Utils 1.14.4 / SongCore 3.17.0 |
 
 ## インストール
 
-1. Beat Saber を 1.40.8 に合わせる (BSManager などのバージョン管理ツールを推奨)
+1. Beat Saber を 1.47.0 に合わせる (BSManager などのバージョン管理ツールを推奨)
 2. BSIPA と上記の依存 MOD をインストールする
-3. [Releases](https://github.com/denpadokei/SyncSaber/releases) から `SyncSaber-10.0.0-bs1.40.8.zip` をダウンロードし、`Plugins` フォルダをゲームフォルダへ上書きコピーする
+3. [Releases](https://github.com/denpadokei/SyncSaber/releases) から `SyncSaber-11.0.0-bs1.47.0.zip` をダウンロードし、`Plugins` フォルダをゲームフォルダへ上書きコピーする
 
 ## 使い方
 
